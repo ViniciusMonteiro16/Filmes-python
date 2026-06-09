@@ -7,10 +7,10 @@ idade = int(input())
 print("Digite seu plano: ")
 plano = input().upper()
 if plano == "BRONZE":
-    print("Filmes dísponiveis:  Forrest Gump, Toy Story, O Rei Leão, Jurassic Park, Titanic, Harry Potter e a Pedra Filosofal, De Volta para o Futuro ")
+    print("Filmes dísponiveis:  \nForrest Gump, \nToy Story, \nO Rei Leão, \nJurassic Park, \nTitanic, \nHarry Potter e a Pedra Filosofal, \nDe Volta para o Futuro ")
 elif plano == "PRATA":
-    print("Filmes dísponiveis:  Forrest Gump, Toy Story, O Rei Leão, Jurassic Park, Titanic, Harry Potter e a Pedra Filosofal, De Volta para o Futuro, Matrix, Gladiador e Os Vingadores " )
+    print("Filmes dísponiveis:  \nForrest Gump, \nToy Story, \nO Rei Leão, \nJurassic Park, \nTitanic, \nHarry Potter e a Pedra Filosofal, \nDe Volta para o Futuro, \nMatrix, \nGladiador, \n Os Vingadores " )
 elif plano == "OURO":
-    print("Filmes dísponiveis:  Forrest Gump, Toy Story, O Rei Leão, Jurassic Park, Titanic, Harry Potter e a Pedra Filosofal, De Volta para o Futuro, Matrix, Gladiador e Os Vingadores, Interestelar, Clube ds Luta, A Origem " )
+    print("Filmes dísponiveis:  \nForrest Gump, \nToy Story, \nO Rei Leão, \nJurassic Park, \nTitanic, \nHarry Potter e a Pedra Filosofal, \nDe Volta para o Futuro, \nMatrix, \nGladiador,  \nOs Vingadores, \nInterestelar, \nClube da Luta, \nA Origem " )
 if idade >=18:
-    print("O Exorcista e It — A Coisa")
+    print("O Exorcista \nIt — A Coisa")
